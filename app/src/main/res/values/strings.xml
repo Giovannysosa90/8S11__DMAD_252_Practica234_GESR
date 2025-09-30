@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">8S11__DMAD_252_Practica2,3,4_GESR</string>
+
+        <!-- Strings originales que se mantienen -->
+        <string name="p1titulo">Agenda en android</string>
+        <string name="lnombre">Ingrese nombre</string>
+        <string name="hnombre">Aqui nombre</string>
+        <string name="ledad">Ingrese edad</string>
+        <string name="hedad">Aqui edad</string>
+        <string name="lcorreo">Ingrese correo</string>
+        <string name="hcorreo">Aqui correo</string>
+        <string name="p1btnnuevo">Nuevo</string>
+        <string name="p1btneditar">Editar</string>
+        <string name="p1btneliminar">Elimina</string>
+        <string name="Graba1">Grabar</string>
+        <string name="Graba2">Grabar</string>
+
+
+        <string name="select_contact">Seleccione</string>
+        <string name="complete_fields">Complete todos los campos</string>
+        <string name="name_exists">El nombre ya existe</string>
+        <string name="email_exists">El correo ya existe</string>
+        <string name="record_saved">Registro guardado</string>
+        <string name="record_updated">Registro actualizado</string>
+        <string name="record_deleted">Registro eliminado</string>
+        <string name="error_saving">Error al guardar</string>
+        <string name="error_age">La edad no se pasara de 100</string>
+        <string name="invalid_age">La edad debe ser un número válido</string>
+    </resources>
